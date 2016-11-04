@@ -2,3 +2,5 @@ This project is base on https://code.msdn.microsoft.com/Using-SignalR-in-WinForm
 
 I modified it so it works like the live chat.
 
+
+
